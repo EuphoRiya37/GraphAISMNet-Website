@@ -1,5 +1,4 @@
 import torch, torch.nn as nn, torch.nn.functional as F
-torch.jit.script = lambda obj, *args, **kwargs: obj
 from torch_geometric.data import Data
 from torch_geometric.nn import GATv2Conv, global_mean_pool, global_max_pool
 import numpy as np, pandas as pd
